@@ -1,0 +1,1 @@
+# blenery.nvim
